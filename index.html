@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Intelli — Dashboard</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <img src="intelly.png" alt="Intelly" class="logo">
+    <nav >
+      <div class="menu-group">Menu</div>
+
+      <ul>
+        <li><a href="#" class="active"><img src="Dashboard.png" alt=""><span>Dashboard</span></a></li>
+        <li><a href="#"><img src="box.png" alt="icon box"><span>Order</span></a></li>
+        <li><a href="#"><img src="graph.png" alt="icon report"><span>Report</span></a></li>
+        <li><a href="#"><img src="truck-grey.png" alt="icon truck"><span>Track</span></a></li>
+        <li><a href="#"><img src="outils.png" alt="icon outils"><span>Maintanance</span></a></li>
+      </ul>
+
+      <div class="menu-group">System</div>
+      <ul>
+        <li><a href="#"><img src="Folder.png" alt="icon folder"><span>Master Data</span></a></li>
+        <li><a href="#"><img src="User.png" alt="icon user"><span>User</span></a></li>
+        <li><a href="#"><img src="Multi-user.png" alt="icon multiuser"><span>Role</span></a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <header class="topbar">
+    <div class="search">
+      <img src="search.png" alt="" width="16" height="16">
+      <input type="search" placeholder="Search">
+    </div>
+
+    <div class="top-right">
+      <div class="profile">
+        <div class="avatar"><img src="burger.png" alt="icon burger" ></div>
+        <p>Delicious Burger</p>
+        <img src="chevron_down.png" alt="" class="chevron">
+      </div>
+      <div><img src="notif.png" alt="" width="18"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Dashboard</h1>
+
+    <section class="kpis" >
+      <div class="kpi">
+        <div class="icon" style="background:var(--accent-1)"><img src="truck.png" alt="icon truck"></div>
+        <div class="meta">
+          <p>2.409 <span>↑ 2.1%</span></p>
+          <h4>Jumlah Pemesan</h4>
+        </div>
+      </div>
+
+      <div class="kpi">
+        <div class="icon" style="background:var(--accent-2)"><img src="truck.png" alt="icon truck" ></div>
+        <div class="meta">
+          <p>68,9%</p>
+          <h4>Pesanan Selesai</h4>
+        </div>
+      </div>
+
+      <div class="kpi">
+        <div class="icon" style="background:var(--accent-3)"><img src="truck.png" alt="icon truck" ></div>
+        <div class="meta">
+          <p>68,9%</p>
+          <h4>KPI Driver</h4>
+        </div>
+      </div>
+
+      <div class="kpi">
+        <div class="icon" style="background:var(--accent-4)"><img src="truck.png" alt="icon truck" ></div>
+        <div class="meta">
+          <p>3.509</p>
+          <h4>Total Customer</h4>
+        </div>
+      </div>
+    </section>
+
+    <section class="statistic-panel" >
+      <div class="chart-wrap" >
+        <div class="statistic-header">
+          <h3 id="statistik-title">Statistik Pemesanan</h3>
+          <div class="date-pill"><img src="calendar.png" alt="icon calendar">18/12/2021</div>
+        </div>
+
+        <div class="chart" >
+          <div class="y-axis" >
+            <span>1000</span>
+            <span>900</span>
+            <span>800</span>
+            <span>700</span>
+            <span>600</span>
+            <span>500</span>
+            <span>400</span>
+            <span>300</span>
+            <span>200</span>
+            <span>100</span>
+            <span>0</span>
+          </div>
+
+          <div class="bars" >
+            <div class="bar"  style="--value:80%"></div>
+            <div class="bar"  style="--value:50%"></div>
+            <div class="bar"  style="--value:65%"></div>
+            <div class="bar"  style="--value:30%"></div>
+            <div class="bar"  style="--value:60%"></div>
+            <div class="bar"  style="--value:40%"></div>
+            <div class="bar"  style="--value:70%"></div>
+            <div class="bar"  style="--value:90%"></div>
+            <div class="bar"  style="--value:55%"></div>
+            <div class="bar"  style="--value:75%"></div>
+            <div class="bar"  style="--value:65%"></div>
+            <div class="bar"  style="--value:60%"></div>
+
+            <div class="months">
+              <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>Mei</span><span>Jun</span>
+              <span>Jul</span><span>Agu</span><span>Sep</span><span>Okt</span><span>Nov</span><span>Des</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="top-customers" >
+        <h4>Customer Pemesan Terbanyak</h4>
+        <ul class="customer-list">
+          <li class="customer-item"><span>PT Javan Cipta Solusi</span><strong>450</strong></li>
+          <li class="customer-item"><span>CV ABCD</span><strong>449</strong></li>
+          <li class="customer-item"><span>CV OQURY TRESNA ANJANI</span><strong>443</strong></li>
+          <li class="customer-item"><span>PT Javan Solusi</span><strong>441</strong></li>
+          <li class="customer-item"><span>PT Insan Cipta Solusi</span><strong>420</strong></li>
+          <li class="customer-item"><span>PT Mitra Informatika</span><strong>412</strong></li>
+          <li class="customer-item"><span>PT Gamatechno Indonesia</span><strong>411</strong></li>
+          <li class="customer-item"><span>Patra Jasa</span><strong>390</strong></li>
+          <li class="customer-item"><span>Patra Arun Badak</span><strong>387</strong></li>
+          <li class="customer-item"><span>Pertamina Corporate University</span><strong>376</strong></li>
+          <li class="customer-item"><span>Pertamina RU IV</span><strong>361</strong></li>
+          <li class="customer-item"><span>PT Pertamina Kilang Balikpapan</span><strong>355</strong></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="overview" >
+      <div class="overview-div">
+        <h4 id="overview-title">Overview Pemesanan</h4>
+        <input class="searchbox" type="text" placeholder="Search..." >
+      </div>
+
+      <div class="table-wrap"  >
+        <table>
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Nama Customer</th>
+              <th>Jenis</th>
+              <th>Kuantitas</th>
+              <th>Tanggal Pengiriman</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Brad Simmons</td><td>Pertamax</td><td>2000 Liter</td><td>21 Desember 2021</td></tr>
+            <tr><td>2</td><td>Jessie Clarson</td><td>Turbo</td><td>2000 Liter</td><td>20 Desember 2021</td></tr>
+            <tr><td>1</td><td>Brad Simmons</td><td>Pertamax</td><td>2000 Liter</td><td>21 Desember 2021</td></tr>
+            <tr><td>2</td><td>Jessie Clarson</td><td>Turbo</td><td>2000 Liter</td><td>20 Desember 2021</td></tr>
+            <tr><td>1</td><td>Brad Simmons</td><td>Pertamax</td><td>2000 Liter</td><td>21 Desember 2021</td></tr>
+            <tr><td>2</td><td>Jessie Clarson</td><td>Turbo</td><td>2000 Liter</td><td>20 Desember 2021</td></tr>
+            <tr><td>1</td><td>Brad Simmons</td><td>Pertamax</td><td>2000 Liter</td><td>21 Desember 2021</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+          <div class="table-footer">
+        <div class="pagination"  >
+          <div style="color:var(--muted)">Prev</div>
+          <div class="page active">1</div>
+          <div class="page">2</div>
+          <div class="page">3</div>
+          <div class="page">4</div>
+          <div class="page">5</div>
+          <div style="color:var(--muted)">Next</div>
+        </div>
+      </div>
+  </main>
+
+</body>
+</html>

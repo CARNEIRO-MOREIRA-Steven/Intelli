@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Admin Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    
+</head>
+<body>
+    <header class="header">
+        <div class="search-bar">
+            <input type="text" placeholder="Search...">
+        </div>
+        <div class="user-profile">
+            <div class="profile-info">
+                <div class="profile-name">Delicious Burger</div>
+            </div>
+            <div class="profile-avatar">DB</div>
+            <i class="fas fa-bell"></i>
+        </div>
+    </header>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <img src="intelly.png" alt="Logo" class="logo">
+        <nav class="menu-section">
+            <div class="menu-title">Menu</div>
+            <a href="#" class="menu-item active">
+                <i class="fas fa-th-large"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class="fas fa-shopping-cart"></i>
+                <span>Order</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class="fas fa-file-alt"></i>
+                <span>Report</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class="fas fa-route"></i>
+                <span>Track</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class="fas fa-tools"></i>
+                <span>Maintenance</span>
+            </a>
+        </nav>
+
+        <nav class="menu-section">
+            <div class="menu-title">Setting</div>
+            <a href="#" class="menu-item">
+                <i class="fas fa-database"></i>
+                <span>Master Data</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class="fas fa-user"></i>
+                <span>User</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class="fas fa-users"></i>
+                <span>Role</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+        <h1 class="page-title">Dashboard</h1>
+
+        <!-- CARDS STATISTIQUES -->
+        <div class="stats-cards">
+            <div class="stat-card">
+                <div class="stat-icon pink">
+                    <i class="fas fa-shopping-bag"></i>
+                </div>
+                <div class="stat-info">
+                    <h3>2,409</h3>
+                    <p>Jumlah Permesaan</p>
+                    <span class="change">↑ 5.2%</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="stat-info">
+                    <h3>68.9%</h3>
+                    <p>Persentasi Selesai</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">
+                    <i class="fas fa-hourglass-half"></i>
+                </div>
+                <div class="stat-info">
+                    <h3>68.9%</h3>
+                    <p>On Proses</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon red">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="stat-info">
+                    <h3>3,509</h3>
+                    <p>Total Customer</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- GRAPHIQUE ET LISTE -->
+        <div class="dashboard-grid">
+            <!-- GRAPHIQUE -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Statistik Permesanan</h2>
+                    <span class="date-badge"><i class="far fa-calendar"></i> 18/12/2021</span>
+                </div>
+                <div class="chart">
+                    <div class="bar" style="height: 60%;">
+                        <span class="bar-label">Jan</span>
+                    </div>
+                    <div class="bar" style="height: 85%;">
+                        <span class="bar-label">Feb</span>
+                    </div>
+                    <div class="bar" style="height: 45%;">
+                        <span class="bar-label">Mar</span>
+                    </div>
+                    <div class="bar" style="height: 70%;">
+                        <span class="bar-label">Apr</span>
+                    </div>
+                    <div class="bar" style="height: 50%;">
+                        <span class="bar-label">Mei</span>
+                    </div>
+                    <div class="bar" style="height: 90%;">
+                        <span class="bar-label">Jun</span>
+                    </div>
+                    <div class="bar" style="height: 65%;">
+                        <span class="bar-label">Jul</span>
+                    </div>
+                    <div class="bar" style="height: 80%;">
+                        <span class="bar-label">Agu</span>
+                    </div>
+                    <div class="bar" style="height: 55%;">
+                        <span class="bar-label">Sep</span>
+                    </div>
+                    <div class="bar" style="height: 95%;">
+                        <span class="bar-label">Okt</span>
+                    </div>
+                    <div class="bar" style="height: 75%;">
+                        <span class="bar-label">Nov</span>
+                    </div>
+                    <div class="bar" style="height: 68%;">
+                        <span class="bar-label">Des</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LISTE CLIENTS -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Customer Permesaan Terbanyak</h2>
+                </div>
+                <div class="customer-list">
+                    <div class="customer-item">
+                        <div class="customer-info">
+                            <h4>PT Javan Cipta Solusi</h4>
+                            <p>CV ABCD</p>
+                        </div>
+                        <span class="customer-count">443</span>
+                    </div>
+                    <div class="customer-item">
+                        <div class="customer-info">
+                            <h4>CV OGURT TRENA ANJANI</h4>
+                            <p>PT Javan Solusi</p>
+                        </div>
+                        <span class="customer-count">443</span>
+                    </div>
+                    <div class="customer-item">
+                        <div class="customer-info">
+                            <h4>PT Rekin Cipto Solusi</h4>
+                            <p>PT Mitra Informatika</p>
+                        </div>
+                        <span class="customer-count">420</span>
+                    </div>
+                    <div class="customer-item">
+                        <div class="customer-info">
+                            <h4>PT Gornadacho Indonesia</h4>
+                            <p>Pertamina BU IV</p>
+                        </div>
+                        <span class="customer-count">411</span>
+                    </div>
+                    <div class="customer-item">
+                        <div class="customer-info">
+                            <h4>Petra Jasa</h4>
+                            <p>Patria Arun Badak</p>
+                        </div>
+                        <span class="customer-count">390</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TABLEAU -->
+        <div class="table-container">
+            <div class="card-header">
+                <h2 class="card-title">Overview Permesanan</h2>
+                <input type="text" placeholder="Search..." style="padding: 8px 15px; border: 1px solid #e0e0e0; border-radius: 5px;">
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Customer</th>
+                        <th>Jenis</th>
+                        <th>Kuantitas</th>
+                        <th>Tanggal Pengiriman</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Brad Simmons</td>
+                        <td>Pertalmax</td>
+                        <td>2000 Liter</td>
+                        <td>21 Desember 2021</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Jessie Clarcson</td>
+                        <td>Turbo</td>
+                        <td>2000 Liter</td>
+                        <td>20 Desember 2021</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>Brad Simmons</td>
+                        <td>Pertalmax</td>
+                        <td>2000 Liter</td>
+                        <td>21 Desember 2021</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Jessie Clarcson</td>
+                        <td>Turbo</td>
+                        <td>2000 Liter</td>
+                        <td>20 Desember 2021</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>Brad Simmons</td>
+                        <td>Pertalmax</td>
+                        <td>2000 Liter</td>
+                        <td>21 Desember 2021</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Jessie Clarcson</td>
+                        <td>Turbo</td>
+                        <td>2000 Liter</td>
+                        <td>20 Desember 2021</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="pagination">
+                <button>Prev</button>
+                <button class="active">1</button>
+                <button>2</button>
+                <button>3</button>
+                <button>4</button>
+                <button>5</button>
+                <button>Next</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
